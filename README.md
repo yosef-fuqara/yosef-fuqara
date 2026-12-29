@@ -1,4 +1,4 @@
-# Yosef Fokra
+# Yosef Fuqara
 
 Full-stack developer and founder of [YoSite Web](https://www.yositeweb.com). I build multilingual websites and e-commerce applications with React, Node.js and Express. I hold a B.Sc. in Computer Science with a focus on AI.
 

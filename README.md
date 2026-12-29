@@ -4,15 +4,22 @@ Full-stack developer and founder of [YoSite Web](https://www.yositeweb.com). I b
 
 [LinkedIn](https://www.linkedin.com/in/yosef-fuqara) · [Project gallery](https://www.yositeweb.com/projects)
 
-## Selected work
+## Live websites
 
-| Website | What I built | Code |
-| --- | --- | --- |
-| [Architecture Lines](https://architecturelines.com) | An architecture and engineering website where a line drawing transitions into a photograph of the finished building. | [Source](https://github.com/yosef-fuqara/architecture-lines) |
-| [YoSite Web](https://www.yositeweb.com) | A React and Vite site with a multilingual project gallery and a WhatsApp contact flow. | [Source](https://github.com/yosef-fuqara/yosite) |
-| Vegetable Store · [Admin sign-in](https://veg-store-project.vercel.app/) | A React storefront and admin panel backed by a Node.js and Express API. Includes order management, payment webhooks and Jest tests. | [Source](https://github.com/yosef-fuqara/veg-store-project) |
+**[Architecture Lines](https://architecturelines.com) · Client project** · [Source code](https://github.com/yosef-fuqara/architecture-lines)  
+I built this website for an architecture and engineering firm. The opening animation turns a line drawing into a photograph of the finished building.
 
-## Interactive concepts
+**[YoSite Web](https://www.yositeweb.com) · My studio website** · [Source code](https://github.com/yosef-fuqara/yosite)  
+I built my studio’s website with React and Vite. It includes a multilingual project gallery and a WhatsApp contact flow.
+
+## Full-stack project
+
+**[Vegetable Store](https://github.com/yosef-fuqara/veg-store-project) · Source code only**  
+I built a React storefront and admin panel backed by a Node.js and Express API. The project includes order management, payment webhooks and Jest tests. The storefront hasn’t been published.
+
+## Demo websites
+
+I designed and built these four demos for fictional businesses and organizations to explore different layouts and interactions.
 
 - [Open Lanes](https://www.yositeweb.com/projects/open-lanes/) — A swimming foundation’s annual report in Arabic, Hebrew and English, with interactive charts and scroll-driven chapters.
 - [Ondine](https://www.yositeweb.com/projects/ondine/) — A jewelry storefront with collection browsing and ring-size selection.
